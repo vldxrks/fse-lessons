@@ -1,2 +1,3 @@
-Рукасов Владислав 
-Ік-42
+# FSE Lessons
+
+Coursework repository for Vladyslav Rukasov, group IK-42.
